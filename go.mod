@@ -1,9 +1,11 @@
 module github.com/inovex/mqtt-stresser
 
-go 1.12
+go 1.24.0
+
+require github.com/eclipse/paho.mqtt.golang v1.5.1
 
 require (
-	github.com/eclipse/paho.mqtt.golang v1.2.0
-	golang.org/x/net v0.0.0-20190424112056-4829fb13d2c6 // indirect
-	golang.org/x/text v0.3.2 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
+	golang.org/x/net v0.44.0 // indirect
+	golang.org/x/sync v0.17.0 // indirect
 )
